@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpwise — Bookkeeping Made Simple & Smart</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+</head>
+<body>
+
+<!-- ══════════════════════════════════
+     LANDING PAGE
+══════════════════════════════════ -->
+<div id="landing" class="page active">
+  <nav>
+    <div class="nav-logo">Alpwise</div>
+    <div class="nav-links">
+      <a onclick="scrollTo('#features')">Features</a>
+      <a onclick="scrollTo('#pricing')">Pricing</a>
+      <a onclick="scrollTo('#cta')">Get Started</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" onclick="showPage('login')">Log in</button>
+      <button class="btn btn-primary" onclick="showPage('signup')">Start free</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <div class="hero-badge"><span></span> Now with AI-powered insights</div>
+      <h1>Bookkeeping Made <em>Simple</em> & Smart</h1>
+      <p class="hero-sub">Stay on top of your finances, track income and expenses, generate reports, and manage your money with confidence.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="showPage('signup')" style="padding:13px 28px;font-size:15px;">Get started free →</button>
+        <button class="btn btn-ghost" onclick="showPage('dashboard')">View demo</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-val">₦2.0M+</div>
+          <div class="hero-stat-label">tracked monthly</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">1,000+</div>
+          <div class="hero-stat-label">active businesses</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">100%</div>
+          <div class="hero-stat-label">data secure</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-visual-header">
+        <div class="dot dot-r"></div><div class="dot dot-y"></div><div class="dot dot-g"></div>
+        <span style="margin-left:8px;font-size:12px;color:var(--text2)">alpwise.app/dashboard</span>
+      </div>
+      <div class="hero-visual-body">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;">
+          <div class="mini-card"><div><div class="mini-card-label">Balance</div><div class="mini-card-val c-green">₦841,500</div></div><span style="font-size:18px;">💰</span></div>
+          <div class="mini-card"><div><div class="mini-card-label">Expenses</div><div class="mini-card-val c-red">₦214,200</div></div><span style="font-size:18px;">📉</span></div>
+        </div>
+        <div style="font-size:12px;color:var(--text2);margin-bottom:10px;font-weight:600;text-transform:uppercase;letter-spacing:1px;">Recent transactions</div>
+        <div class="mini-txn">
+          <div class="mini-txn-icon" style="background:var(--accent-dim);">💼</div>
+          <div class="mini-txn-info"><div class="mini-txn-name">Client Invoice #043</div><div class="mini-txn-date">Today</div></div>
+          <div class="mini-txn-amt c-green">+₦150,000</div>
+        </div>
+        <div class="mini-txn">
+          <div class="mini-txn-icon" style="background:var(--red-dim);">🏢</div>
+          <div class="mini-txn-info"><div class="mini-txn-name">Office Rent</div><div class="mini-txn-date">Yesterday</div></div>
+          <div class="mini-txn-amt c-red">-₦85,000</div>
+        </div>
+        <div class="mini-txn">
+          <div class="mini-txn-icon" style="background:var(--blue-dim);">⚡</div>
+          <div class="mini-txn-info"><div class="mini-txn-name">NEPA Bill</div><div class="mini-txn-date">Apr 5</div></div>
+          <div class="mini-txn-amt c-red">-₦12,500</div>
+        </div>
+        <div class="mini-txn">
+          <div class="mini-txn-icon" style="background:var(--accent-dim);">🤝</div>
+          <div class="mini-txn-info"><div class="mini-txn-name">Consulting Fee</div><div class="mini-txn-date">Apr 4</div></div>
+          <div class="mini-txn-amt c-green">+₦200,000</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="features" style="border-top:1px solid var(--border)">
+  <div class="section">
+    <div class="section-label">Features</div>
+    <h2>Everything you need to stay on top</h2>
+    <p class="section-sub">Built for Nigerian freelancers, small businesses, and entrepreneurs.</p>
+    <div class="features-grid">
+      <div class="feat-card">
+        <div class="feat-icon" style="background:var(--accent-dim);">📊</div>
+        <div class="feat-title">Live Dashboard</div>
+        <div class="feat-desc">See your balance, income, and expenses update in real time. Always know where you stand.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:var(--blue-dim);">💸</div>
+        <div class="feat-title">Transaction Tracking</div>
+        <div class="feat-desc">Log income and expenses with categories and dates. Search, filter, and find anything instantly.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:rgba(255,209,102,0.12);">📈</div>
+        <div class="feat-title">Monthly Reports</div>
+        <div class="feat-desc">Automatically summarize your finances by month. See profit, trends, and spending patterns.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:var(--red-dim);">🔐</div>
+        <div class="feat-title">Secure & Private</div>
+        <div class="feat-desc">Your financial data stays yours. Encrypted storage, individual accounts, zero sharing.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:var(--accent-dim);">📱</div>
+        <div class="feat-title">Works Anywhere</div>
+        <div class="feat-desc">Access from desktop or mobile. Your data syncs across all your devices automatically.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:var(--blue-dim);">⚡</div>
+        <div class="feat-title">Fast & Simple</div>
+        <div class="feat-desc">No accounting degree required. If you can fill a form, you can use Alpwise.</div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <div id="pricing" style="border-top:1px solid var(--border);">
+  <div class="section">
+    <div class="section-label">Pricing</div>
+    <h2>Start free, scale when ready</h2>
+    <p class="section-sub">No hidden fees. No credit card required to start.</p>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="pricing-plan">Starter</div>
+        <div class="pricing-price">Free</div>
+        <div class="pricing-desc">Perfect for getting started.</div>
+        <ul class="pricing-features">
+          <li>Up to 50 transactions/month</li>
+          <li>Dashboard & reports</li>
+          <li>1 user account</li>
+          <li>Email support</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" onclick="showPage('signup')">Get started</button>
+      </div>
+      <div class="pricing-card popular">
+        <div class="popular-badge">Most popular</div>
+        <div class="pricing-plan">Pro</div>
+        <div class="pricing-price">₦3,500 <span>/month</span></div>
+        <div class="pricing-desc">For growing businesses.</div>
+        <ul class="pricing-features">
+          <li>Unlimited transactions</li>
+          <li>PDF/CSV export</li>
+          <li>Advanced reports</li>
+          <li>Priority support</li>
+        </ul>
+        <button class="btn btn-primary btn-block" onclick="showPage('signup')">Start Pro →</button>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-plan">Business</div>
+        <div class="pricing-price">₦9,000 <span>/month</span></div>
+        <div class="pricing-desc">For teams and agencies.</div>
+        <ul class="pricing-features">
+          <li>Everything in Pro</li>
+          <li>Multi-user access</li>
+          <li>API access</li>
+          <li>Dedicated account manager</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" onclick="showPage('signup')">Contact us</button>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <div id="cta" class="cta-section" style="border-top:1px solid var(--border)">
+    <div class="cta-inner">
+      <div class="section-label" style="text-align:center;">Ready to start?</div>
+      <h2>Take control of your finances today</h2>
+      <p style="color:var(--text2);margin:16px 0 32px;">Join 1,000+ businesses already using Alpwise to manage their money smarter.</p>
+      <button class="btn btn-primary" onclick="showPage('signup')" style="padding:14px 32px;font-size:16px;">Create your free account →</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="nav-logo">Alpwise</div>
+    <p>© 2026 Alpwise. Built with ❤️ in Nigeria.</p>
+    <p style="color:var(--text3);font-size:13px;">Privacy · Terms · Support</p>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════
+     SIGNUP PAGE
+══════════════════════════════════ -->
+<div id="signup" class="page">
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">Alpwise</div>
+      <div class="auth-title">Create your account</div>
+      <div class="auth-sub">Start tracking your finances in minutes.</div>
+      <div class="alert" id="signup-alert"></div>
+      <div class="form-row">
+        <div class="form-group"><label>First name</label><input type="text" placeholder="Chidi" id="signup-fname"></div>
+        <div class="form-group"><label>Last name</label><input type="text" placeholder="Okafor" id="signup-lname"></div>
+      </div>
+      <div class="form-group"><label>Email address</label><input type="email" placeholder="chidi@business.com" id="signup-email"></div>
+      <div class="form-group"><label>Password</label><input type="password" placeholder="Min. 8 characters" id="signup-pass"></div>
+      <div class="form-group"><label>Confirm password</label><input type="password" placeholder="Repeat password" id="signup-pass2"></div>
+      <button type="button" class="btn btn-primary btn-block" style="padding:13px;" onclick="doSignup()">Create account</button>
+      <div class="auth-footer">Already have an account? <a onclick="showPage('login')">Log in</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     LOGIN PAGE
+══════════════════════════════════ -->
+<div id="login" class="page">
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">Alpwise</div>
+      <div class="auth-title">Welcome back</div>
+      <div class="auth-sub">Log in to your Alpwise account.</div>
+      <div class="alert" id="login-alert"></div>
+      <div class="form-group"><label>Email address</label><input type="email" placeholder="you@example.com" id="login-email"></div>
+      <div class="form-group"><label>Password</label><input type="password" placeholder="Your password" id="login-pass"></div>
+      <div style="text-align:right;margin-bottom:20px;"><a onclick="showPage('forgot-password')" style="font-size:13px;color:var(--accent);cursor:pointer;">Forgot password?</a></div>
+      <button type="button" class="btn btn-primary btn-block" style="padding:13px;" onclick="doLogin()">Log in</button>
+      <div class="auth-footer">Don't have an account? <a onclick="showPage('signup')">Sign up free</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     DASHBOARD PAGE
+══════════════════════════════════ -->
+<div id="dashboard" class="page">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">Alpwise</div>
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">Main</div>
+        <div class="nav-item active" onclick="showPage('dashboard')"><span class="ni-icon">📊</span> Dashboard</div>
+        <div class="nav-item" onclick="showPage('transactions')"><span class="ni-icon">💸</span> Transactions</div>
+        <div class="nav-item" onclick="showPage('reports')"><span class="ni-icon">📈</span> Reports</div>
+        <div class="sidebar-section">Account</div>
+        <div class="nav-item" onclick="showPage('settings')"><span class="ni-icon">⚙️</span> Settings</div>
+        <div class="nav-item" onclick="showPage('landing')"><span class="ni-icon">🚪</span> Log out</div>
+      </nav>
+      <div class="sidebar-user">
+        <div class="avatar" id="dash-avatar">CO</div>
+        <div><div class="user-name" id="dash-username">Chidi Okafor</div><div class="user-email">chidi@business.com</div></div>
+      </div>
+    </aside>
+    <main class="app-main">
+      <div class="app-header">
+        <div>
+          <h3>Dashboard</h3>
+          <div style="font-size:13px;color:var(--text2);margin-top:2px;" id="dash-greeting">Good morning, Chidi 👋</div>
+        </div>
+        <button class="btn btn-primary btn-sm" onclick="openModal('add-txn-modal')">+ Add transaction</button>
+      </div>
+      <div class="app-content">
+        <div class="stat-grid">
+          <div class="stat-card">
+            <div class="stat-card-label">Balance <span class="stat-badge up" id="balance-badge">+12%</span></div>
+            <div class="stat-val" id="stat-balance">₦0</div>
+            <div class="stat-sub">Total available</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-label">Income <span class="stat-badge up">This month</span></div>
+            <div class="stat-val" id="stat-income">₦0</div>
+            <div class="stat-sub">Total earned</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-label">Expenses <span class="stat-badge down">This month</span></div>
+            <div class="stat-val" id="stat-expenses">₦0</div>
+            <div class="stat-sub">Total spent</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header"><div class="card-title">Recent transactions</div><button class="btn btn-ghost btn-sm" onclick="showPage('transactions')">See all</button></div>
+            <div id="recent-txns">
+              <div class="empty-state"><div class="es-icon">💳</div><p>No transactions yet.<br>Add your first one!</p></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-header"><div class="card-title">Income vs Expenses</div></div>
+            <div class="bar-chart" id="dash-bar-chart">
+              <div style="color:var(--text2);font-size:13px;text-align:center;padding:20px;">Add transactions to see chart</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     TRANSACTIONS PAGE
+══════════════════════════════════ -->
+<div id="transactions" class="page">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">Alpwise</div>
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">Main</div>
+        <div class="nav-item" onclick="showPage('dashboard')"><span class="ni-icon">📊</span> Dashboard</div>
+        <div class="nav-item active" onclick="showPage('transactions')"><span class="ni-icon">💸</span> Transactions</div>
+        <div class="nav-item" onclick="showPage('reports')"><span class="ni-icon">📈</span> Reports</div>
+        <div class="sidebar-section">Account</div>
+        <div class="nav-item" onclick="showPage('settings')"><span class="ni-icon">⚙️</span> Settings</div>
+        <div class="nav-item" onclick="showPage('landing')"><span class="ni-icon">🚪</span> Log out</div>
+      </nav>
+      <div class="sidebar-user">
+        <div class="avatar">CO</div>
+        <div><div class="user-name">Chidi Okafor</div><div class="user-email">chidi@business.com</div></div>
+      </div>
+    </aside>
+    <main class="app-main">
+      <div class="app-header">
+        <div><h3>Transactions</h3><div style="font-size:13px;color:var(--text2);margin-top:2px;" id="txn-count">0 records</div></div>
+        <button class="btn btn-primary btn-sm" onclick="openModal('add-txn-modal')">+ Add transaction</button>
+      </div>
+      <div class="app-content">
+        <div class="filters">
+          <button class="filter-btn active" onclick="filterTxns('all',this)">All</button>
+          <button class="filter-btn" onclick="filterTxns('income',this)">Income</button>
+          <button class="filter-btn" onclick="filterTxns('expense',this)">Expenses</button>
+          <input type="text" placeholder="🔍 Search..." id="txn-search" oninput="renderTransactions()" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:7px 14px;color:var(--text);font-family:var(--font-body);font-size:13px;outline:none;margin-left:auto;width:200px;">
+        </div>
+        <div class="card" style="padding:0;overflow:hidden;">
+          <div id="txn-list">
+            <div class="empty-state"><div class="es-icon">💸</div><p>No transactions yet.<br>Click "+ Add transaction" to get started.</p></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     REPORTS PAGE
+══════════════════════════════════ -->
+<div id="reports" class="page">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">Alpwise</div>
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">Main</div>
+        <div class="nav-item" onclick="showPage('dashboard')"><span class="ni-icon">📊</span> Dashboard</div>
+        <div class="nav-item" onclick="showPage('transactions')"><span class="ni-icon">💸</span> Transactions</div>
+        <div class="nav-item active" onclick="showPage('reports')"><span class="ni-icon">📈</span> Reports</div>
+        <div class="sidebar-section">Account</div>
+        <div class="nav-item" onclick="showPage('settings')"><span class="ni-icon">⚙️</span> Settings</div>
+        <div class="nav-item" onclick="showPage('landing')"><span class="ni-icon">🚪</span> Log out</div>
+      </nav>
+      <div class="sidebar-user">
+        <div class="avatar">CO</div>
+        <div><div class="user-name">Chidi Okafor</div><div class="user-email">chidi@business.com</div></div>
+      </div>
+    </aside>
+    <main class="app-main">
+      <div class="app-header">
+        <div><h3>Reports</h3><div style="font-size:13px;color:var(--text2);margin-top:2px;">Monthly financial summary</div></div>
+        <select id="report-month" onchange="renderReports()" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 14px;color:var(--text);font-family:var(--font-body);font-size:13px;outline:none;">
+        </select>
+      </div>
+      <div class="app-content">
+        <div class="report-month-grid">
+          <div class="stat-card"><div class="stat-card-label">Total Income</div><div class="stat-val c-green" id="rep-income">₦0</div><div class="stat-sub">This month</div></div>
+          <div class="stat-card"><div class="stat-card-label">Total Expenses</div><div class="stat-val c-red" id="rep-expenses">₦0</div><div class="stat-sub">This month</div></div>
+          <div class="stat-card"><div class="stat-card-label">Net Profit</div><div class="stat-val" id="rep-profit">₦0</div><div class="stat-sub">Income − Expenses</div></div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header"><div class="card-title">Spending by category</div></div>
+            <div id="rep-categories">
+              <div class="empty-state"><div class="es-icon">📂</div><p>No expense data for this month.</p></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-header"><div class="card-title">Monthly transactions</div></div>
+            <div id="rep-txn-list">
+              <div class="empty-state"><div class="es-icon">📋</div><p>No transactions for this month.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     SETTINGS PAGE
+══════════════════════════════════ -->
+<div id="settings" class="page">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">Alpwise</div>
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">Main</div>
+        <div class="nav-item" onclick="showPage('dashboard')"><span class="ni-icon">📊</span> Dashboard</div>
+        <div class="nav-item" onclick="showPage('transactions')"><span class="ni-icon">💸</span> Transactions</div>
+        <div class="nav-item" onclick="showPage('reports')"><span class="ni-icon">📈</span> Reports</div>
+        <div class="sidebar-section">Account</div>
+        <div class="nav-item active" onclick="showPage('settings')"><span class="ni-icon">⚙️</span> Settings</div>
+        <div class="nav-item" onclick="showPage('landing')"><span class="ni-icon">🚪</span> Log out</div>
+      </nav>
+      <div class="sidebar-user">
+        <div class="avatar">CO</div>
+        <div><div class="user-name">Chidi Okafor</div><div class="user-email">chidi@business.com</div></div>
+      </div>
+    </aside>
+    <main class="app-main">
+      <div class="app-header"><h3>Settings</h3></div>
+      <div class="app-content" style="max-width:600px;">
+        <div class="alert success" id="settings-success">Profile updated successfully!</div>
+        <div class="settings-section">
+          <h4>👤 Profile</h4>
+          <div class="form-row">
+            <div class="form-group"><label>First name</label><input type="text" id="set-fname" value="Chidi"></div>
+            <div class="form-group"><label>Last name</label><input type="text" id="set-lname" value="Okafor"></div>
+          </div>
+          <div class="form-group"><label>Email address</label><input type="email" id="set-email" value="chidi@business.com"></div>
+          <button type="button" class="btn btn-primary" onclick="saveProfile()">Save profile</button>
+        </div>
+        <div class="settings-section">
+          <h4>🔐 Change Password</h4>
+          <div class="alert" id="pwd-alert"></div>
+          <div class="form-group"><label>Current password</label><input type="password" placeholder="••••••••" id="set-current-pass"></div>
+          <div class="form-group"><label>New password</label><input type="password" placeholder="••••••••" id="set-new-pass"></div>
+          <div class="form-group"><label>Confirm new password</label><input type="password" placeholder="••••••••" id="set-confirm-pass"></div>
+          <button type="button" class="btn btn-ghost" onclick="changePassword()">Update password</button>
+        </div>
+        <div class="settings-section" style="border-color:rgba(255,95,95,0.2);">
+          <h4 style="color:var(--red);">⚠️ Danger Zone</h4>
+          <p style="font-size:14px;color:var(--text2);margin-bottom:16px;">These actions are irreversible. Please be careful.</p>
+          <div style="display:flex;gap:12px;">
+            <button class="btn btn-danger btn-sm" onclick="doLogout()">Log out</button>
+            <button class="btn btn-danger btn-sm" onclick="openModal('delete-confirm-modal')">Delete account</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     ADD TRANSACTION MODAL
+══════════════════════════════════ -->
+<div class="modal-overlay" id="add-txn-modal">
+  <div class="modal">
+    <div class="modal-title">Add Transaction</div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Type</label>
+        <select id="txn-type">
+          <option value="income">💰 Income</option>
+          <option value="expense">💸 Expense</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Amount (₦)</label>
+        <input type="number" id="txn-amount" placeholder="0.00" min="0">
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Description</label>
+      <input type="text" id="txn-desc" placeholder="e.g. Client Invoice #043">
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Category</label>
+        <select id="txn-category">
+          <option>Sales</option>
+          <option>Consulting</option>
+          <option>Freelance</option>
+          <option>Rent</option>
+          <option>Utilities</option>
+          <option>Salaries</option>
+          <option>Marketing</option>
+          <option>Transport</option>
+          <option>Food</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Date</label>
+        <input type="date" id="txn-date">
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeModal('add-txn-modal')">Cancel</button>
+      <button class="btn btn-primary" onclick="addTransaction()">Add transaction</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     FORGOT PASSWORD PAGE
+══════════════════════════════════ -->
+<div id="forgot-password" class="page">
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">Alpwise</div>
+      <div class="auth-title">Reset password</div>
+      <div class="auth-sub">Enter your email to receive reset instructions.</div>
+      <div class="alert" id="reset-alert"></div>
+      <div class="form-group"><label>Email address</label><input type="email" placeholder="you@example.com" id="reset-email"></div>
+      <button type="button" class="btn btn-primary btn-block" style="padding:13px;" onclick="requestPasswordReset()">Send reset link</button>
+      <div class="auth-footer">Remember your password? <a onclick="showPage('login')">Log in</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     DELETE ACCOUNT CONFIRMATION MODAL
+══════════════════════════════════ -->
+<div class="modal-overlay" id="delete-confirm-modal">
+  <div class="modal" style="max-width:380px;">
+    <div class="modal-title">⚠️ Delete Account</div>
+    <p style="color:var(--text2);margin-bottom:16px;font-size:14px;">This action is permanent and cannot be undone. All your data will be deleted.</p>
+    <p style="color:var(--red);margin-bottom:20px;font-size:13px;font-weight:500;">Type "<strong>DELETE</strong>" to confirm:</p>
+    <div class="form-group"><input type="text" id="delete-confirm-text" placeholder="Delete confirmation" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:11px 14px;color:var(--text);font-family:var(--font-body);font-size:14px;outline:none;"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeModal('delete-confirm-modal')">Cancel</button>
+      <button class="btn btn-danger" onclick="confirmDeleteAccount()">Delete Account</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     MOBILE BOTTOM NAV
+══════════════════════════════════ -->
+<div class="mobile-nav">
+  <div class="mobile-nav-inner">
+    <button class="mob-nav-item" id="mob-dash" onclick="showPage('dashboard')"><span class="mn-icon">📊</span> Dashboard</button>
+    <button class="mob-nav-item" id="mob-txn" onclick="showPage('transactions')"><span class="mn-icon">💸</span> Transactions</button>
+    <button class="mob-nav-item" id="mob-rep" onclick="showPage('reports')"><span class="mn-icon">📈</span> Reports</button>
+    <button class="mob-nav-item" id="mob-set" onclick="showPage('settings')"><span class="mn-icon">⚙️</span> Settings</button>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     SIDEBAR OVERLAY FOR MOBILE
+══════════════════════════════════ -->
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="closeSidebar()"></div>
+<script src="script.js" defer></script>
+
+</body>
+</html>
